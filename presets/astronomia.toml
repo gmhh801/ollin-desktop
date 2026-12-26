@@ -1,0 +1,24 @@
+# Preset cíclico: Astronomía en tiempo real (100% offline)
+# Calcula Sol, Luna, planetas clásicos, estaciones y Día Juliano localmente en Rust.
+# Opcional: define [location] (lat/lon) en config.toml para amanecer, atardecer y altura local.
+
+name = "astronomia"
+description = "Ciclo astronómico en tiempo real: Sol, Luna, planetas y estaciones"
+
+[defaults]
+id = "astronomia"
+dock = "top"
+layer = "bottom"
+speed = 58
+opacity = 0.90
+background = "#0b1120"
+text_color = "#e2e8f0"
+accent_color = "#38bdf8"
+font_size = 18
+separator = "   ✦   "
+
+[[sources]]
+type = "astronomy"
+name = "Cosmos"
+refresh_secs = 60
+items = ["sol", "luna", "estaciones", "planetas", "tiempo"]

@@ -1,0 +1,26 @@
+# Preset cíclico: Calendario Hebreo (100% offline)
+# Conversión exacta lunisolar (ciclo metónico de 19 años y reglas Dechiyot),
+# festividades, Cuenta del Ómer y próximo Shabat.
+# Idiomas: langs = ["es"], ["he"] o ["he", "es"]
+
+name = "hebreo"
+description = "Calendario hebreo, festividades, Shabat y ciclo metónico"
+
+[defaults]
+id = "hebreo"
+dock = "top"
+layer = "bottom"
+speed = 56
+opacity = 0.90
+background = "#0d1524"
+text_color = "#eef2ff"
+accent_color = "#60a5fa"
+font_size = 16
+separator = "   ✡   "
+langs = ["he", "es"]
+
+[[sources]]
+type = "calendar"
+name = "Hebreo"
+tradition = "hebrew"
+refresh_secs = 300

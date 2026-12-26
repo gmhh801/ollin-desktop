@@ -1,0 +1,25 @@
+# Preset cíclico: Evangelio y Lecturas del Día (vía Evangelizo con caché local 24 h)
+# Descarga 1 vez al día la Primera Lectura y el Evangelio del rito romano en español
+# (o latín/inglés cambiando `langs`) y los guarda en `data/cache/` para funcionar offline.
+
+name = "evangelio"
+description = "Evangelio y lecturas del día (online con caché diario 24 h)"
+
+[defaults]
+id = "evangelio"
+dock = "top"
+layer = "bottom"
+speed = 55
+opacity = 0.90
+background = "#18130d"
+text_color = "#fef3c7"
+accent_color = "#eab308"
+font_size = 17
+separator = "   ☩   "
+langs = ["es"]
+
+[[sources]]
+type = "daily_gospel"
+name = "Evangelio"
+refresh_secs = 3600
+readings = ["FR", "GSP"]

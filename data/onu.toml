@@ -1,0 +1,272 @@
+# Días y Semanas Internacionales de las Naciones Unidas (ONU)
+# Referencia oficial: https://www.un.org/es/observances/list-days-weeks
+# Editable con recarga automática (hot-reload).
+
+# ─── SEMANAS INTERNACIONALES ─────────────────────────────────────
+[[weeks]]
+start_month = 2
+start_day = 1
+end_month = 2
+end_day = 7
+name = "Semana Mundial de la Armonía Interconfesional"
+note = "Diálogo entre religiones, confesiones y creencias"
+url = "https://www.un.org/es/observances/interfaith-harmony-week"
+
+[[weeks]]
+start_month = 10
+start_day = 4
+end_month = 10
+end_day = 10
+name = "Semana Mundial del Espacio"
+note = "Contribución de la ciencia y la tecnología espaciales a la humanidad"
+url = "https://www.un.org/es/observances/world-space-week"
+
+[[weeks]]
+start_month = 10
+start_day = 24
+end_month = 10
+end_day = 30
+name = "Semana del Desarme"
+note = "Conciencia y comprensión sobre cuestiones de desarme y paz"
+url = "https://www.un.org/es/observances/disarmament-week"
+
+# ─── FECHAS MÓVILES OFICIALES ────────────────────────────────────
+[[movable]]
+month = 5
+weekday = "sat"
+nth = 2
+name = "Día Mundial de las Aves Migratorias (primavera)"
+note = "Conservación de las aves migratorias y sus hábitats"
+url = "https://www.un.org/es/observances/migratory-bird-day"
+
+[[movable]]
+month = 7
+weekday = "sat"
+nth = 1
+name = "Día Internacional de las Cooperativas"
+note = "Economía solidaria y desarrollo sostenible"
+url = "https://www.un.org/es/observances/cooperatives-day"
+
+[[movable]]
+month = 9
+weekday = "thu"
+nth = -1
+name = "Día Marítimo Mundial"
+note = "Seguridad marítima y protección del medio marino (OMI)"
+url = "https://www.un.org/es/observances/maritime-day"
+
+[[movable]]
+month = 10
+weekday = "mon"
+nth = 1
+name = "Día Mundial del Hábitat"
+note = "Derecho básico a una vivienda adecuada y ciudades sostenibles"
+url = "https://www.un.org/es/observances/habitat-day"
+
+[[movable]]
+month = 10
+weekday = "sat"
+nth = 2
+name = "Día Mundial de las Aves Migratorias (otoño)"
+note = "Protección de las rutas migratorias globales"
+url = "https://www.un.org/es/observances/migratory-bird-day"
+
+[[movable]]
+month = 11
+weekday = "thu"
+nth = 3
+name = "Día Mundial de la Filosofía"
+note = "Valor perdurable de la filosofía para el pensamiento humano (UNESCO)"
+url = "https://www.un.org/es/observances/philosophy-day"
+
+[[movable]]
+month = 11
+weekday = "sun"
+nth = 3
+name = "Día Mundial en Recuerdo de las Víctimas de los Accidentes de Tráfico"
+note = "Seguridad vial y memoria de las víctimas"
+url = "https://www.un.org/es/observances/road-traffic-victims-day"
+
+# ─── FECHAS FIJAS (MM-DD) ────────────────────────────────────────
+[fixed]
+
+# ENERO
+"01-04" = [{ name = "Día Mundial del Braille", note = "Accesibilidad e inclusión para personas ciegas y con discapacidad visual", url = "https://www.un.org/es/observances/braille-day" }]
+"01-24" = [{ name = "Día Internacional de la Educación", note = "La educación como derecho humano, bien público y responsabilidad colectiva", url = "https://www.un.org/es/observances/education-day" }]
+"01-26" = [{ name = "Día Internacional de la Energía Limpia", note = "Transición justa e inclusiva hacia energías sostenibles", url = "https://www.un.org/es/observances/clean-energy-day" }]
+"01-27" = [{ name = "Día Internacional de Conmemoración en Memoria de las Víctimas del Holocausto", note = "Memoria histórica y prevención del genocidio", url = "https://www.un.org/es/observances/holocaust-remembrance-day" }]
+
+# FEBRERO
+"02-02" = [{ name = "Día Mundial de los Humedales", note = "Ecosistemas vitales para la biodiversidad y el agua", url = "https://www.un.org/es/observances/world-wetlands-day" }]
+"02-04" = [{ name = "Día Internacional de la Fraternidad Humana", note = "Convivencia pacífica, diálogo cultural y solidaridad", url = "https://www.un.org/es/observances/human-fraternity" }]
+"02-06" = [{ name = "Día Internacional de Tolerancia Cero con la Mutilación Genital Femenina", url = "https://www.un.org/es/observances/female-genital-mutilation-day" }]
+"02-10" = [{ name = "Día Mundial de las Legumbres", note = "Nutrición y agricultura sostenible (FAO)", url = "https://www.un.org/es/observances/world-pulses-day" }]
+"02-11" = [{ name = "Día Internacional de la Mujer y la Niña en la Ciencia", note = "Acceso y participación plena en la ciencia y la tecnología", url = "https://www.un.org/es/observances/women-and-girls-in-science-day" }]
+"02-13" = [{ name = "Día Mundial de la Radio", note = "Medio universal de comunicación, cultura e información (UNESCO)", url = "https://www.un.org/es/observances/world-radio-day" }]
+"02-20" = [{ name = "Día Mundial de la Justicia Social", note = "Equidad, trabajo decente y erradicación de la pobreza", url = "https://www.un.org/es/observances/social-justice-day" }]
+"02-21" = [{ name = "Día Internacional de la Lengua Materna", note = "Preservación de la diversidad lingüística y cultural (UNESCO)", url = "https://www.un.org/es/observances/mother-language-day" }]
+
+# MARZO
+"03-01" = [{ name = "Día de la Cero Discriminación", note = "Igualdad ante la ley y dignidad de todas las personas", url = "https://www.un.org/es/observances/zero-discrimination-day" }]
+"03-03" = [{ name = "Día Mundial de la Vida Silvestre", note = "Fauna y flora silvestres del planeta", url = "https://www.un.org/es/observances/world-wildlife-day" }]
+"03-08" = [{ name = "Día Internacional de la Mujer", note = "Igualdad de derechos y participación de las mujeres", url = "https://www.un.org/es/observances/womens-day" }]
+"03-15" = [{ name = "Día Internacional para Combatir la Islamofobia", url = "https://www.un.org/es/observances/anti-islamophobia-day" }]
+"03-20" = [{ name = "Día Internacional de la Felicidad", note = "El bienestar humano como aspiración universal", url = "https://www.un.org/es/observances/happiness-day" }]
+"03-21" = [
+  { name = "Día Internacional de los Bosques", url = "https://www.un.org/es/observances/forests-and-trees-day" },
+  { name = "Día Mundial de la Poesía", note = "Expresión lingüística de la humanidad (UNESCO)", url = "https://www.un.org/es/observances/world-poetry-day" },
+  { name = "Día Internacional de la Eliminación de la Discriminación Racial", url = "https://www.un.org/es/observances/end-racism-day" },
+  { name = "Día Mundial del Síndrome de Down", url = "https://www.un.org/es/observances/down-syndrome-day" },
+]
+"03-22" = [{ name = "Día Mundial del Agua", note = "Gestión sostenible del agua dulce", url = "https://www.un.org/es/observances/water-day" }]
+"03-23" = [{ name = "Día Meteorológico Mundial", note = "Clima, atmósfera y alerta temprana (OMM)", url = "https://www.un.org/es/observances/meteorological-day" }]
+"03-24" = [
+  { name = "Día Mundial de la Tuberculosis", url = "https://www.un.org/es/observances/tuberculosis-day" },
+  { name = "Día Internacional del Derecho a la Verdad", url = "https://www.un.org/es/observances/right-to-truth-day" },
+]
+"03-25" = [{ name = "Día Internacional de Recuerdo de las Víctimas de la Esclavitud y la Trata Transatlántica", url = "https://www.un.org/es/observances/decade-people-african-descent/slave-trade-remembrance-day" }]
+
+# ABRIL
+"04-02" = [{ name = "Día Mundial de Concienciación sobre el Autismo", url = "https://www.un.org/es/observances/autism-day" }]
+"04-06" = [{ name = "Día Internacional del Deporte para el Desarrollo y la Paz", url = "https://www.un.org/es/observances/sport-day" }]
+"04-07" = [{ name = "Día Mundial de la Salud", note = "Aniversario de la OMS", url = "https://www.un.org/es/observances/world-health-day" }]
+"04-12" = [{ name = "Día Internacional de los Vuelos Espaciales Tripulados", note = "Aniversario del vuelo de Yuri Gagarin (1961)", url = "https://www.un.org/es/observances/human-spaceflight-day" }]
+"04-21" = [{ name = "Día Mundial de la Creatividad y la Innovación", url = "https://www.un.org/es/observances/creativity-and-innovation-day" }]
+"04-22" = [{ name = "Día Internacional de la Madre Tierra", note = "Armonía con la naturaleza y cuidado del planeta", url = "https://www.un.org/es/observances/earth-day" }]
+"04-23" = [
+  { name = "Día Mundial del Libro y del Derecho de Autor", note = "Fomento de la lectura y el patrimonio editorial (UNESCO)", url = "https://www.un.org/es/observances/book-and-copyright-day" },
+  { name = "Día del Idioma Español en las Naciones Unidas", note = "Celebración del multilingüismo y la cultura hispanohablante", url = "https://www.un.org/es/observances/spanish-language-day" },
+]
+"04-26" = [{ name = "Día Mundial de la Propiedad Intelectual", url = "https://www.un.org/es/observances/intellectual-property-day" }]
+"04-30" = [{ name = "Día Internacional del Jazz", note = "El jazz como fuerza para la paz y el diálogo (UNESCO)", url = "https://www.un.org/es/observances/jazz-day" }]
+
+# MAYO
+"05-03" = [{ name = "Día Mundial de la Libertad de Prensa", note = "Periodismo independiente y derecho a la información", url = "https://www.un.org/es/observances/press-freedom-day" }]
+"05-15" = [{ name = "Día Internacional de las Familias", url = "https://www.un.org/es/observances/international-day-of-families" }]
+"05-16" = [
+  { name = "Día Internacional de la Convivencia en Paz", url = "https://www.un.org/es/observances/living-in-peace-day" },
+  { name = "Día Internacional de la Luz", note = "La luz en la ciencia, la cultura y el arte (UNESCO)", url = "https://www.un.org/es/observances/light-day" },
+]
+"05-17" = [{ name = "Día Mundial de las Telecomunicaciones y de la Sociedad de la Información", url = "https://www.un.org/es/observances/telecommunication-and-information-society-day" }]
+"05-20" = [{ name = "Día Mundial de las Abejas", note = "Polinizadores esenciales para la vida y la alimentación", url = "https://www.un.org/es/observances/bee-day" }]
+"05-21" = [
+  { name = "Día Mundial de la Diversidad Cultural para el Diálogo y el Desarrollo", url = "https://www.un.org/es/observances/cultural-diversity-day" },
+  { name = "Día Internacional del Té", url = "https://www.un.org/es/observances/tea-day" },
+]
+"05-22" = [{ name = "Día Internacional de la Diversidad Biológica", url = "https://www.un.org/es/observances/biological-diversity-day" }]
+"05-29" = [{ name = "Día Internacional del Personal de Paz de las Naciones Unidas", url = "https://www.un.org/es/observances/peacekeepers-day" }]
+"05-31" = [{ name = "Día Mundial Sin Tabaco", url = "https://www.un.org/es/observances/world-no-tobacco-day" }]
+
+# JUNIO
+"06-01" = [{ name = "Día Mundial de las Madres y los Padres", url = "https://www.un.org/es/observances/parents-day" }]
+"06-03" = [{ name = "Día Mundial de la Bicicleta", note = "Movilidad limpia, saludable y sostenible", url = "https://www.un.org/es/observances/bicycle-day" }]
+"06-05" = [{ name = "Día Mundial del Medio Ambiente", note = "Acción global por la protección ambiental (PNUMA)", url = "https://www.un.org/es/observances/environment-day" }]
+"06-07" = [{ name = "Día Mundial de la Inocuidad de los Alimentos", url = "https://www.un.org/es/observances/food-safety-day" }]
+"06-08" = [{ name = "Día Mundial de los Océanos", note = "Conservación y uso sostenible de los mares", url = "https://www.un.org/es/observances/oceans-day" }]
+"06-12" = [{ name = "Día Mundial contra el Trabajo Infantil", url = "https://www.un.org/es/observances/world-day-against-child-labour" }]
+"06-14" = [{ name = "Día Mundial del Donante de Sangre", url = "https://www.un.org/es/observances/blood-donor-day" }]
+"06-17" = [{ name = "Día Mundial de Lucha contra la Desertificación y la Sequía", url = "https://www.un.org/es/observances/desertification-day" }]
+"06-20" = [{ name = "Día Mundial de los Refugiados", url = "https://www.un.org/es/observances/refugee-day" }]
+"06-21" = [
+  { name = "Día Internacional del Yoga", url = "https://www.un.org/es/observances/yoga-day" },
+  { name = "Día Internacional de la Celebración del Solsticio", note = "Tradiciones astronómicas y culturales de los solsticios", url = "https://www.un.org/es/observances/solstice-day" },
+]
+"06-23" = [{ name = "Día de las Naciones Unidas para la Administración Pública", url = "https://www.un.org/es/observances/public-service-day" }]
+"06-26" = [
+  { name = "Día Internacional de la Lucha contra el Uso Indebido y el Tráfico Ilícito de Drogas", url = "https://www.un.org/es/observances/end-drug-abuse-day" },
+  { name = "Día Internacional en Apoyo de las Víctimas de la Tortura", url = "https://www.un.org/es/observances/torture-victims-day" },
+]
+"06-30" = [
+  { name = "Día Internacional de los Asteroides", url = "https://www.un.org/es/observances/asteroid-day" },
+  { name = "Día Internacional del Parlamentarismo", url = "https://www.un.org/es/observances/parlamentarism-day" },
+]
+
+# JULIO
+"07-11" = [{ name = "Día Mundial de la Población", url = "https://www.un.org/es/observances/world-population-day" }]
+"07-15" = [{ name = "Día Mundial de las Habilidades de la Juventud", url = "https://www.un.org/es/observances/world-youth-skills-day" }]
+"07-18" = [{ name = "Día Internacional de Nelson Mandela", note = "Reconciliación, justicia y servicio a la comunidad", url = "https://www.un.org/es/observances/nelson-mandela-day" }]
+"07-20" = [
+  { name = "Día Mundial del Ajedrez", url = "https://www.un.org/es/observances/world-chess-day" },
+  { name = "Día Internacional de la Luna", note = "Aniversario del primer alunizaje humano (Apolo 11, 1969)", url = "https://www.un.org/es/observances/moon-day" },
+]
+"07-30" = [
+  { name = "Día Internacional de la Amistad", url = "https://www.un.org/es/observances/friendship-day" },
+  { name = "Día Mundial contra la Trata de Personas", url = "https://www.un.org/es/observances/end-human-trafficking-day" },
+]
+
+# AGOSTO
+"08-09" = [{ name = "Día Internacional de los Pueblos Indígenas", note = "Derechos, lenguas y saberes ancestrales", url = "https://www.un.org/es/observances/indigenous-day" }]
+"08-12" = [{ name = "Día Internacional de la Juventud", url = "https://www.un.org/es/observances/youth-day" }]
+"08-19" = [{ name = "Día Mundial de la Asistencia Humanitaria", url = "https://www.un.org/es/observances/humanitarian-day" }]
+"08-23" = [{ name = "Día Internacional del Recuerdo de la Trata de Esclavos y de su Abolición", url = "https://www.un.org/es/observances/slave-trade-remembrance-day" }]
+"08-29" = [{ name = "Día Internacional contra los Ensayos Nucleares", url = "https://www.un.org/es/observances/end-nuclear-tests-day" }]
+"08-30" = [{ name = "Día Internacional de las Víctimas de Desapariciones Forzadas", url = "https://www.un.org/es/observances/victims-enforced-disappearance" }]
+
+# SEPTIEMBRE
+"09-05" = [{ name = "Día Internacional de la Beneficencia", url = "https://www.un.org/es/observances/charity-day" }]
+"09-07" = [{ name = "Día Internacional del Aire Limpio por un cielo azul", url = "https://www.un.org/es/observances/clean-air-day" }]
+"09-08" = [{ name = "Día Internacional de la Alfabetización", url = "https://www.un.org/es/observances/literacy-day" }]
+"09-15" = [{ name = "Día Internacional de la Democracia", url = "https://www.un.org/es/observances/democracy-day" }]
+"09-16" = [{ name = "Día Internacional de la Preservación de la Capa de Ozono", url = "https://www.un.org/es/observances/ozone-day" }]
+"09-21" = [{ name = "Día Internacional de la Paz", note = "Fortalecimiento de los ideales de paz entre todas las naciones", url = "https://www.un.org/es/observances/international-day-peace" }]
+"09-23" = [{ name = "Día Internacional de las Lenguas de Señas", url = "https://www.un.org/es/observances/sign-languages-day" }]
+"09-26" = [{ name = "Día Internacional para la Eliminación Total de las Armas Nucleares", url = "https://www.un.org/es/observances/nuclear-weapons-elimination-day" }]
+"09-27" = [{ name = "Día Mundial del Turismo", url = "https://www.un.org/es/observances/tourism-day" }]
+"09-29" = [{ name = "Día Internacional de Concienciación sobre la Pérdida y el Desperdicio de Alimentos", url = "https://www.un.org/es/observances/end-food-loss-waste-day" }]
+"09-30" = [{ name = "Día Internacional de la Traducción", note = "Puentes entre lenguas y culturas (en memoria de San Jerónimo)", url = "https://www.un.org/es/observances/international-translation-day" }]
+
+# OCTUBRE
+"10-01" = [{ name = "Día Internacional de las Personas de Edad", url = "https://www.un.org/es/observances/older-persons-day" }]
+"10-02" = [{ name = "Día Internacional de la No Violencia", note = "Aniversario del nacimiento de Mahatma Gandhi", url = "https://www.un.org/es/observances/non-violence-day" }]
+"10-05" = [{ name = "Día Mundial de los Docentes", url = "https://www.un.org/es/observances/world-teachers-day" }]
+"10-10" = [{ name = "Día Mundial de la Salud Mental", url = "https://www.un.org/es/observances/mental-health-day" }]
+"10-11" = [{ name = "Día Internacional de la Niña", url = "https://www.un.org/es/observances/girl-child-day" }]
+"10-13" = [{ name = "Día Internacional para la Reducción del Riesgo de Desastres", url = "https://www.un.org/es/observances/disaster-reduction-day" }]
+"10-15" = [{ name = "Día Internacional de las Mujeres Rurales", url = "https://www.un.org/es/observances/rural-women-day" }]
+"10-16" = [{ name = "Día Mundial de la Alimentación", note = "Fundación de la FAO (1945)", url = "https://www.un.org/es/observances/world-food-day" }]
+"10-17" = [{ name = "Día Internacional para la Erradicación de la Pobreza", url = "https://www.un.org/es/observances/day-for-eradicating-poverty" }]
+"10-24" = [{ name = "Día de las Naciones Unidas", note = "Entrada en vigor de la Carta de la ONU (1945)", url = "https://www.un.org/es/observances/un-day" }]
+"10-27" = [{ name = "Día Mundial del Patrimonio Audiovisual", url = "https://www.un.org/es/observances/audiovisual-heritage-day" }]
+"10-31" = [{ name = "Día Mundial de las Ciudades", url = "https://www.un.org/es/observances/cities-day" }]
+
+# NOVIEMBRE
+"11-02" = [{ name = "Día Internacional para Poner Fin a la Impunidad de los Crímenes contra Periodistas", url = "https://www.un.org/es/observances/end-impunity-crimes-against-journalists" }]
+"11-05" = [{ name = "Día Mundial de Concienciación sobre los Tsunamis", url = "https://www.un.org/es/observances/tsunami-awareness-day" }]
+"11-10" = [{ name = "Día Mundial de la Ciencia para la Paz y el Desarrollo", url = "https://www.un.org/es/observances/world-science-day" }]
+"11-14" = [{ name = "Día Mundial de la Diabetes", url = "https://www.un.org/es/observances/diabetes-day" }]
+"11-16" = [{ name = "Día Internacional para la Tolerancia", url = "https://www.un.org/es/observances/tolerance-day" }]
+"11-19" = [{ name = "Día Mundial del Inodoro", note = "Acceso universal al saneamiento seguro", url = "https://www.un.org/es/observances/toilet-day" }]
+"11-20" = [{ name = "Día Mundial de la Infancia", note = "Convención sobre los Derechos del Niño", url = "https://www.un.org/es/observances/world-childrens-day" }]
+"11-21" = [{ name = "Día Mundial de la Televisión", url = "https://www.un.org/es/observances/world-television-day" }]
+"11-25" = [{ name = "Día Internacional de la Eliminación de la Violencia contra la Mujer", note = "En memoria de las hermanas Mirabal (República Dominicana)", url = "https://www.un.org/es/observances/ending-violence-against-women-day" }]
+"11-29" = [{ name = "Día Internacional de Solidaridad con el Pueblo Palestino", url = "https://www.un.org/es/observances/international-day-of-solidarity-with-the-palestinian-people" }]
+
+# DICIEMBRE
+"12-01" = [{ name = "Día Mundial del SIDA", url = "https://www.un.org/es/observances/world-aids-day" }]
+"12-02" = [{ name = "Día Internacional para la Abolición de la Esclavitud", url = "https://www.un.org/es/observances/slavery-abolition-day" }]
+"12-03" = [{ name = "Día Internacional de las Personas con Discapacidad", url = "https://www.un.org/es/observances/day-of-persons-with-disabilities" }]
+"12-05" = [
+  { name = "Día Internacional de los Voluntarios", url = "https://www.un.org/es/observances/volunteer-day" },
+  { name = "Día Mundial del Suelo", note = "Suelos sanos para la vida y los ecosistemas (FAO)", url = "https://www.un.org/es/observances/world-soil-day" },
+]
+"12-07" = [{ name = "Día de la Aviación Civil Internacional", url = "https://www.un.org/es/observances/civil-aviation-day" }]
+"12-09" = [
+  { name = "Día Internacional contra la Corrupción", url = "https://www.un.org/es/observances/anti-corruption-day" },
+  { name = "Día Internacional para la Conmemoración y Dignificación de las Víctimas del Genocidio", url = "https://www.un.org/es/observances/genocide-prevention-day" },
+]
+"12-10" = [{ name = "Día de los Derechos Humanos", note = "Declaración Universal de los Derechos Humanos (1948)", url = "https://www.un.org/es/observances/human-rights-day" }]
+"12-11" = [{ name = "Día Internacional de las Montañas", url = "https://www.un.org/es/observances/mountain-day" }]
+"12-12" = [
+  { name = "Día Internacional de la Cobertura Sanitaria Universal", url = "https://www.un.org/es/observances/universal-health-coverage-day" },
+  { name = "Día Internacional de la Neutralidad", url = "https://www.un.org/es/observances/neutrality-day" },
+]
+"12-18" = [
+  { name = "Día Internacional del Migrante", url = "https://www.un.org/es/observances/migrants-day" },
+  { name = "Día Mundial de la Lengua Árabe", url = "https://www.un.org/es/observances/arab-language-day" },
+]
+"12-20" = [{ name = "Día Internacional de la Solidaridad Humana", url = "https://www.un.org/es/observances/human-solidarity-day" }]
+"12-21" = [
+  { name = "Día Mundial del Baloncesto", url = "https://www.un.org/es/observances/basketball-day" },
+  { name = "Día Mundial de la Meditación", note = "Paz interior y bienestar humano (Resolución ONU 2024)", url = "https://www.un.org/es/observances/meditation-day" },
+]
+"12-27" = [{ name = "Día Internacional de la Preparación ante las Epidemias", note = "Prevención, resiliencia y solidaridad sanitaria global", url = "https://www.un.org/es/observances/epidemic-preparedness-day" }]

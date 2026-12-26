@@ -1,0 +1,25 @@
+# Preset cíclico: Tonalpohualli Mexica / Nahua (260 días) + Xiuhpohualli (365 días)
+# 100% offline usando la correlación histórica de Alfonso Caso (13 ago 1521 jul. = 1 Coatl).
+# Muestra Tonalli del día, trecena (1–20), rumbo cósmico, Yohualtecuhtli (1–9) y veintena.
+
+name = "tonalpohualli"
+description = "Tonalpohualli (260 días), trecena, Yohualtecuhtli y Xiuhpohualli"
+
+[defaults]
+id = "tonalpohualli"
+dock = "top"
+layer = "bottom"
+speed = 55
+opacity = 0.90
+background = "#1c140d"
+text_color = "#fef3c7"
+accent_color = "#f59e0b"
+font_size = 16
+separator = "   ❖   "
+langs = ["es"]
+
+[[sources]]
+type = "calendar"
+name = "Tonalpohualli"
+tradition = "tonalpohualli"
+refresh_secs = 300

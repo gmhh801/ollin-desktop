@@ -1,0 +1,10 @@
+# Archivo de ejemplo para fuentes de tipo text_file
+# - Una línea = un ítem en la barra
+# - Las líneas que empiezan con # se ignoran
+# - Agrega " | https://..." al final si quieres que el ítem se pueda abrir con clic
+# - Prueba editar y guardar este archivo mientras la app corre: se recarga solo.
+
+Bienvenido a Ollin Desktop: edita notas.txt o config.toml para ver la recarga automática
+Pasa el cursor sobre la barra para pausar el desplazamiento y haz clic en ítems con enlace
+Documentación oficial de Tauri v2 | https://v2.tauri.app
+Documentación del lenguaje Rust | https://www.rust-lang.org

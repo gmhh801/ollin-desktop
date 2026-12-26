@@ -1,0 +1,36 @@
+[package]
+name = "ollin-desktop"
+version = "0.2.0"
+description = "Barras flotantes ultra-livianas de ciclos del tiempo, astronomía, calendarios, liturgia y noticias en Rust nativo"
+authors = ["Geovani Misael Hernández"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/gmhh801/ollin-desktop"
+homepage = "https://gmhh801.github.io/"
+edition = "2021"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+cosmic-text = "0.12"
+tray-icon = { version = "0.27", default-features = false, features = ["ksni"] }
+raw-window-handle = "0.6"
+open = "5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "fs"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "gzip"] }
+feed-rs = "2"
+notify = "6.1"
+dirs = "5"
+chrono = "0.4"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11rb = "0.13"
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

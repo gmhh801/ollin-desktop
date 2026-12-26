@@ -1,0 +1,35 @@
+# Preset cíclico: Liturgia de las Horas (100% offline, multilingüe ES / LA / EL)
+# Selecciona automáticamente el Tiempo Litúrgico, la Semana del Salterio (I–IV),
+# la Hora Canónica según tu reloj (Laudes, Tercia, Sexta, Nona, Vísperas, Completas),
+# los Salmos/Cánticos propios y el color litúrgico del día.
+#
+# En config.toml puedes elegir el idioma o combinar varios:
+#   langs = ["es"]              # solo español
+#   langs = ["la"]              # solo latín (Vulgata)
+#   langs = ["el"]              # solo griego (Septuaginta LXX / NT)
+#   langs = ["la", "es"]        # latín + español (por defecto)
+#   langs = ["la", "el", "es"]  # los tres idiomas
+
+name = "liturgia_horas"
+description = "Salmos y cánticos de la Liturgia de las Horas (ES / LA / EL)"
+
+[defaults]
+id = "liturgia_horas"
+dock = "top"
+layer = "bottom"
+speed = 54
+opacity = 0.90
+background = "#14101b"
+text_color = "#f3efe6"
+accent_color = "#a855f7"
+auto_liturgical_color = true
+font_size = 17
+separator = "   ☩   "
+langs = ["la", "es"]
+
+[[sources]]
+type = "liturgy"
+name = "Horas"
+mode = "hours"
+refresh_secs = 60
+sanctoral_path = "./data/santoral.toml"

@@ -1,0 +1,26 @@
+# Preset cíclico: Días y Semanas Internacionales de la ONU (100% offline)
+# Muestra las conmemoraciones oficiales del día, semanas internacionales activas
+# y las próximas efemérides de Naciones Unidas con enlaces directos a un.org.
+# Editable en `data/onu.toml` con hot-reload.
+
+name = "onu"
+description = "Días y semanas internacionales de la ONU (con enlaces a un.org)"
+
+[defaults]
+id = "onu"
+dock = "top"
+layer = "bottom"
+speed = 58
+opacity = 0.90
+background = "#091826"
+text_color = "#e0f2fe"
+accent_color = "#009edb"
+font_size = 16
+separator = "   ⊕   "
+
+[[sources]]
+type = "observances"
+name = "⊕ ONU"
+path = "./data/onu.toml"
+refresh_secs = 300
+upcoming = 3

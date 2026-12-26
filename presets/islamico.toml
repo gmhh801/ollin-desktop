@@ -1,0 +1,26 @@
+# Preset cíclico: Calendario Islámico (Hijri) + Horarios de Oración (Salat)
+# 100% offline: calendario lunar tabular (±1 día según avistamiento Hilal)
+# y horas de oración (Fayr, Dhuhr, Asr, Magrib, Isha) calculadas para tu [location].
+# Idiomas: langs = ["es"], ["ar"] o ["ar", "es"]
+
+name = "islamico"
+description = "Calendario Hijri, festividades y horas de oración (Salat)"
+
+[defaults]
+id = "islamico"
+dock = "top"
+layer = "bottom"
+speed = 56
+opacity = 0.90
+background = "#0b1a16"
+text_color = "#ecfdf5"
+accent_color = "#34d399"
+font_size = 16
+separator = "   ☪   "
+langs = ["ar", "es"]
+
+[[sources]]
+type = "calendar"
+name = "Hijri"
+tradition = "islamic"
+refresh_secs = 60

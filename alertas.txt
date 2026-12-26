@@ -1,0 +1,4 @@
+# Segunda barra de ejemplo (ideal para avisos locales, recordatorios o logs cortos)
+Segunda barra independiente activa: arrástrala desde el ícono ⋮⋮ a la izquierda
+Puedes ocultar o mostrar cada barra individualmente desde el ícono en la bandeja del sistema
+Tip: cualquier script puede escribir líneas aquí y aparecerán en segundos en tu escritorio

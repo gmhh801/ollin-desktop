@@ -1,0 +1,28 @@
+# Preset cíclico: Santoral Católico y Tiempo Litúrgico del día (100% offline)
+# Combina el Calendario Romano General, fiestas móviles calculadas por Pascua,
+# las fiestas patronales de República Dominicana y el color litúrgico del día.
+# Puedes personalizar o agregar fechas en `data/santoral.toml`.
+
+name = "santoral"
+description = "Santoral católico del día, fiestas móviles y color litúrgico"
+
+[defaults]
+id = "santoral"
+dock = "top"
+layer = "bottom"
+speed = 56
+opacity = 0.90
+background = "#171214"
+text_color = "#f5f0e8"
+accent_color = "#d97706"
+auto_liturgical_color = true
+font_size = 16
+separator = "   ✝   "
+langs = ["es"]
+
+[[sources]]
+type = "liturgy"
+name = "Santoral"
+mode = "sanctoral"
+refresh_secs = 300
+sanctoral_path = "./data/santoral.toml"

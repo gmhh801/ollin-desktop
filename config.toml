@@ -1,0 +1,117 @@
+# Configuración principal de Ollin Desktop
+# Al guardar cambios en este archivo, las barras se actualizan automáticamente.
+# dock: "top" (arriba), "bottom" (abajo) o "floating" (libre con x/y).
+# layer: "bottom" (detrás de ventanas), "normal" o "top" (siempre encima).
+# pause_on_hover: false (por defecto) o true para pausar al pasar el mouse.
+# Puedes activar ciclos listos con: preset = "astronomia" (ver carpeta presets/).
+
+[general]
+default_refresh_secs = 300
+bar_gap = 1.0
+pause_on_hover = false
+
+[location]
+name = "Santo Domingo"
+lat = 18.4861
+lon = -69.9312
+
+[[bars]]
+id = "noticias"
+dock = "bottom"
+speed = 65.0
+opacity = 0.9
+background = "#111318"
+text_color = "#f0f2f5"
+accent_color = "#3b82f6"
+font_size = 22
+separator = "   •   "
+layer = "bottom"
+visible = false
+
+[[bars.sources]]
+type = "rss"
+name = "HN"
+url = "https://hnrss.org/frontpage"
+refresh_secs = 300
+max_items = 15
+
+[[bars.sources]]
+type = "text_file"
+name = "Notas"
+path = "./notas.txt"
+max_items = 20
+
+[[bars]]
+id = "liturgia_es"
+preset = "liturgia_horas"
+dock = "top"
+layer = "top"
+langs = ["es"]
+sync_group = "liturgia"
+
+[[bars]]
+id = "liturgia_la"
+preset = "liturgia_horas"
+dock = "top"
+langs = ["la"]
+sync_group = "liturgia"
+
+[[bars]]
+id = "liturgia_el"
+preset = "liturgia_horas"
+dock = "top"
+langs = ["el"]
+sync_group = "liturgia"
+
+[[bars]]
+preset = "santoral"
+dock = "top"
+visible = false
+
+[[bars]]
+preset = "hebreo"
+dock = "top"
+visible = false
+
+[[bars]]
+preset = "islamico"
+dock = "top"
+visible = false
+
+[[bars]]
+preset = "tonalpohualli"
+dock = "top"
+visible = false
+
+[[bars]]
+preset = "onu"
+dock = "top"
+visible = false
+
+[[bars]]
+preset = "astronomia"
+dock = "top"
+visible = false
+
+[[bars]]
+id = "avisos"
+dock = "top"
+speed = 75.0
+opacity = 0.88
+background = "#1a1216"
+text_color = "#ffe4e6"
+accent_color = "#fb7185"
+font_size = 22
+separator = "   —   "
+layer = "bottom"
+visible = false
+
+[[bars.sources]]
+type = "text_file"
+name = "Sistema"
+path = "./alertas.txt"
+max_items = 20
+
+[[bars]]
+preset = "evangelio"
+dock = "top"

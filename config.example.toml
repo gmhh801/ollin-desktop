@@ -1,0 +1,32 @@
+# Plantilla de configuración de Ollin Desktop
+# Copia este archivo como `config.toml` y edítalo a tu gusto.
+# Omitir x, y, width y height activa el ajuste automático a la pantalla y apilamiento.
+
+[general]
+default_refresh_secs = 300
+bar_gap = 1
+pause_on_hover = false
+
+[[bars]]
+id = "noticias"
+layer = "bottom"        # "bottom" (al fondo), "normal" o "top" (siempre encima)
+speed = 65
+opacity = 0.90
+background = "#111318"
+text_color = "#f0f2f5"
+accent_color = "#3b82f6"
+font_size = 14
+separator = "   •   "
+
+[[bars.sources]]
+type = "rss"
+name = "HN"
+url = "https://hnrss.org/frontpage"
+refresh_secs = 300
+max_items = 15
+
+[[bars.sources]]
+type = "text_file"
+name = "Notas"
+path = "./notas.txt"
+max_items = 20
