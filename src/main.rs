@@ -15,7 +15,8 @@ use crate::config::{
 };
 use crate::engine::SourceEngine;
 use crate::platform::{
-    configure_native_window, get_work_area, is_primary_mouse_down, ScreenWorkArea,
+    apply_window_identity, configure_native_window, get_work_area, is_primary_mouse_down,
+    ScreenWorkArea,
 };
 use crate::presets::list_available_presets;
 use crate::renderer::{blit_frame, ItemHitbox, TextRenderer, TickerStrip, HANDLE_WIDTH};
@@ -310,16 +311,19 @@ impl TickerApp {
                 existing.redraw(paused);
             } else {
                 let logical_size = LogicalSize::new(width, height);
-                let attrs = WindowAttributes::default()
-                    .with_title(format!("Ollin Desktop - {}", bar_cfg.id))
-                    .with_decorations(false)
-                    .with_inner_size(logical_size)
-                    .with_min_inner_size(logical_size)
-                    .with_max_inner_size(logical_size)
-                    .with_position(LogicalPosition::new(x, y))
-                    .with_resizable(false)
-                    .with_window_level(to_winit_level(layer))
-                    .with_visible(is_visible);
+                let attrs = apply_window_identity(
+                    WindowAttributes::default()
+                        .with_title(format!("Ollin Desktop - {}", bar_cfg.id))
+                        .with_decorations(false)
+                        .with_inner_size(logical_size)
+                        .with_min_inner_size(logical_size)
+                        .with_max_inner_size(logical_size)
+                        .with_position(LogicalPosition::new(x, y))
+                        .with_resizable(false)
+                        .with_window_level(to_winit_level(layer))
+                        .with_visible(is_visible),
+                    &format!("ollin-desktop-{}", bar_cfg.id),
+                );
 
                 match event_loop.create_window(attrs) {
                     Ok(raw_win) => {

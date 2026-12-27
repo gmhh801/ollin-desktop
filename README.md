@@ -121,6 +121,33 @@ Artículo con enlace clicable | https://ejemplo.com/articulo
 
 ---
 
+## Gestores de ventanas en mosaico (*Tiling WMs*) y Wayland
+
+Cada barra de Ollin Desktop declara explícitamente la clase / `app_id` **`ollin-desktop`** (y tipo `Utility` en X11) para facilitar su exclusión en gestores de ventanas autoajustables.
+
+- **Sesiones Linux Wayland (KDE Plasma, Hyprland, Sway, etc.):** actualmente las barras se crean como ventanas estándar (`xdg_toplevel`, aún sin soporte nativo de `wlr-layer-shell`). Si necesitas posicionamiento automático, opacidad nativa y omitir barra de tareas en Wayland, puedes lanzarlo mediante XWayland:
+  ```bash
+  WINIT_UNIX_BACKEND=x11 ./target/release/ollin-desktop
+  ```
+- **Reglas de exclusión en *tiling WMs*:**
+  - **KDE Plasma + Krohnkite:** añade `ollin-desktop` en la lista de clases ignoradas o flotantes (*Ignore classes* / *Floating classes*) en la configuración del script Krohnkite.
+  - **Hyprland:**
+    ```ini
+    windowrulev2 = float, class:^(ollin-desktop)$
+    ```
+  - **Sway:**
+    ```ini
+    for_window [app_id="ollin-desktop"] floating enable
+    ```
+  - **i3:**
+    ```ini
+    for_window [class="ollin-desktop"] floating enable
+    ```
+
+*(Hoja de ruta: añadir soporte nativo `zwlr_layer_shell_v1` en Wayland para anclar las barras al borde sin necesidad de reglas manuales).*
+
+---
+
 ## Estructura del proyecto
 
 - `src/main.rs`: bucle de eventos multi-ventana (`winit`), interacción de ratón, grupos sincronizados y temporizador de animación.

@@ -1,6 +1,26 @@
 use crate::config::WindowLayer;
 use winit::event_loop::ActiveEventLoop;
-use winit::window::Window;
+use winit::window::{Window, WindowAttributes};
+
+/// Asigna identidad de ventana consistente (`app_id` en Wayland y `WM_CLASS` + tipo `Utility` en X11)
+/// para facilitar reglas de exclusión en gestores de ventanas en mosaico (*tiling WMs*).
+pub fn apply_window_identity(attrs: WindowAttributes, instance: &str) -> WindowAttributes {
+    #[cfg(target_os = "linux")]
+    {
+        use winit::platform::wayland::WindowAttributesExtWayland;
+        use winit::platform::x11::{WindowAttributesExtX11, WindowType};
+
+        let attrs = WindowAttributesExtWayland::with_name(attrs, "ollin-desktop", instance);
+        WindowAttributesExtX11::with_name(attrs, "ollin-desktop", instance)
+            .with_x11_window_type(vec![WindowType::Utility])
+    }
+
+    #[cfg(not(target_os = "linux"))]
+    {
+        let _ = instance;
+        attrs
+    }
+}
 
 #[derive(Debug, Clone, Copy)]
 pub struct ScreenWorkArea {
