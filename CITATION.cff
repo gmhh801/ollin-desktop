@@ -3,6 +3,7 @@ type: software
 title: "Ollin Desktop"
 message: "Si utilizas o referencias este software, por favor cítalo utilizando los siguientes metadatos."
 version: "0.2.0"
+doi: 10.5281/zenodo.25675986
 date-released: "2026-12-27"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/gmhh801/ollin-desktop"

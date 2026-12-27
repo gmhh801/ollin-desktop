@@ -2,6 +2,10 @@
   <img src="assets/logo.jpg" alt="Ollin Desktop — logotipo (monitor + glifo Ollin)" width="220" />
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25675986"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25675986.svg" alt="DOI 10.5281/zenodo.25675986" /></a>
+</p>
+
 # Ollin Desktop
 
 > *Ollin* (del náhuatl *Nahui Ollin*, «Cuatro Movimiento»): el movimiento perpetuo de los ciclos del tiempo y del cosmos sobre tu escritorio.
