@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.jpg" alt="Ollin Desktop — boceto del logotipo (monitor + glifo Ollin)" width="200" />
+</p>
+
 # Ollin Desktop
 
 > *Ollin* (del náhuatl *Nahui Ollin*, «Cuatro Movimiento»): el movimiento perpetuo de los ciclos del tiempo y del cosmos sobre tu escritorio.
