@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.jpg" alt="Ollin Desktop — boceto del logotipo (monitor + glifo Ollin)" width="200" />
+  <img src="assets/logo.jpg" alt="Ollin Desktop — logotipo (monitor + glifo Ollin)" width="220" />
 </p>
 
 # Ollin Desktop
