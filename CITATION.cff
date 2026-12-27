@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+type: software
+title: "Ollin Desktop"
+message: "Si utilizas o referencias este software, por favor cítalo utilizando los siguientes metadatos."
+version: "0.2.0"
+date-released: "2026-12-27"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/gmhh801/ollin-desktop"
+url: "https://gmhh801.github.io/"
+abstract: "Aplicación nativa y ultra-liviana en Rust (winit + softbuffer + cosmic-text) de barras flotantes para el escritorio inspirada en el Nahui Ollin («Cuatro Movimiento»). Incluye 8 presets cíclicos (Tonalpohualli y Xiuhpohualli, astronomía en tiempo real, Liturgia de las Horas sincronizada, Evangelio del día, Santoral, calendario Hebreo, calendario Islámico y efemérides de la ONU), además de RSS y archivos de texto locales."
+authors:
+  - family-names: "Hernández"
+    given-names: "Geovani Misael"
+    orcid: "https://orcid.org/0009-0005-8161-5166"
+    affiliation: "Instituto Superior Pedro Francisco Bonó"
+keywords:
+  - ollin-desktop
+  - nahui-ollin
+  - rust
+  - desktop-ticker
+  - tonalpohualli
+  - liturgia-de-las-horas
+  - calendarios
+  - software-libre
