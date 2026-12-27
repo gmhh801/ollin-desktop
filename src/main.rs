@@ -1161,12 +1161,15 @@ impl ApplicationHandler<AppEvent> for TickerApp {
             self.finalize_bar_drop(event_loop, &id);
         }
 
-        // 1b. Reaplicar propiedades X11 tras mapear ventanas (elimina entradas de barra de tareas)
+        // 1b. Reaplicar propiedades X11 y posición tras mapear ventanas
+        // (elimina entradas de barra de tareas y corrige colocación inicial en KWin/XWayland)
         for bar in self.bars.values_mut() {
             if let Some(at) = bar.reconfigure_native_at {
                 if now >= at {
                     bar.reconfigure_native_at = None;
                     if bar.visible {
+                        let (ex, ey) = bar.expected_pos;
+                        bar.set_programmatic_position(ex, ey);
                         configure_native_window(
                             &bar.window,
                             bar.config.resolved_layer(),
@@ -1316,8 +1319,23 @@ fn main() {
         config_path.display()
     );
 
-    let event_loop = EventLoop::<AppEvent>::with_user_event()
+    let mut builder = EventLoop::<AppEvent>::with_user_event();
+    #[cfg(target_os = "linux")]
+    {
+        let force_wayland = std::env::var("OLLIN_BACKEND")
+            .map(|v| v.eq_ignore_ascii_case("wayland"))
+            .unwrap_or(false);
+        let has_x11 = std::env::var("DISPLAY")
+            .map(|v| !v.trim().is_empty())
+            .unwrap_or(false);
+        if !force_wayland && has_x11 {
+            use winit::platform::x11::EventLoopBuilderExtX11;
+            builder.with_x11();
+        }
+    }
+    let event_loop = builder
         .build()
+        .or_else(|_| EventLoop::<AppEvent>::with_user_event().build())
         .expect("No se pudo crear el event loop");
     let proxy = event_loop.create_proxy();
 

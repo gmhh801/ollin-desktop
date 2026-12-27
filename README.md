@@ -129,9 +129,9 @@ Artículo con enlace clicable | https://ejemplo.com/articulo
 
 Cada barra de Ollin Desktop declara explícitamente la clase / `app_id` **`ollin-desktop`** (y tipo `Utility` en X11) para facilitar su exclusión en gestores de ventanas autoajustables.
 
-- **Sesiones Linux Wayland (KDE Plasma, Hyprland, Sway, etc.):** actualmente las barras se crean como ventanas estándar (`xdg_toplevel`, aún sin soporte nativo de `wlr-layer-shell`). Si necesitas posicionamiento automático, opacidad nativa y omitir barra de tareas en Wayland, puedes lanzarlo mediante XWayland:
+- **Sesiones Linux Wayland (KDE Plasma, Hyprland, Sway, etc.):** mientras no haya soporte nativo de `wlr-layer-shell`, Ollin Desktop prefiere automáticamente **X11 / XWayland** (si `DISPLAY` está disponible) para que funcionen el posicionamiento exacto en bordes, la opacidad nativa, el apilamiento y omitir la barra de tareas. Si deseas forzar Wayland puro, ejecuta:
   ```bash
-  WINIT_UNIX_BACKEND=x11 ./target/release/ollin-desktop
+  OLLIN_BACKEND=wayland ./target/release/ollin-desktop
   ```
 - **Reglas de exclusión en *tiling WMs*:**
   - **KDE Plasma + Krohnkite:** añade `ollin-desktop` en la lista de clases ignoradas o flotantes (*Ignore classes* / *Floating classes*) en la configuración del script Krohnkite.
